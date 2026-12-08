@@ -30,7 +30,7 @@ Billing, Stripe, pricing tiers, self-serve phone-number purchase, and features b
 ## Remaining items
 
 - [x] **11. Route tests.** Chat, Twilio webhook and document routes with the database and AI SDK mocked.
-- [ ] **12. Uptime workflow.** A scheduled GitHub Action that checks `/demo` and `/api/health` and keeps a single `uptime` issue up to date.
+- [x] **12. Uptime workflow.** A scheduled GitHub Action that checks `/demo` and `/api/health` and keeps a single `uptime` issue up to date. Verified on the success path (scheduled runs passing, no issue open); the open-and-close issue path has not been triggered by a real outage.
 - [x] **13. Evaluation harness.** About twenty questions over the demo knowledge base, including unanswerable ones, reporting hit@1, hit@5 and how often the assistant correctly declines.
 - [x] **14. Structure-aware chunking.** Split on headings, paragraphs and sentences instead of fixed character offsets; kept only if the evaluation does not regress.
 - [x] **15. Evaluation results in the README.** Honest before and after numbers from items 13 and 14.
